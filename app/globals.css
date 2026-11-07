@@ -95,13 +95,15 @@ html:not(.js) .theme { display: none }
 .nav-name { display: grid; grid-template-columns: 0fr; visibility: hidden; margin-right: 0 }
 .nav-name a { min-width: 0; overflow: clip; white-space: nowrap; padding-inline: 0; color: var(--ink); font: 400 18px/1 var(--f-serif); letter-spacing: -.02em }
 .nav-in > nav { margin-right: auto }
+.nav .logo { min-width: 0; padding: 0 12px 0 0; color: var(--ink); flex: none }
+.logo svg { height: 18px; width: auto; overflow: hidden }
+@media (min-width: 640px) { .nav .logo { padding-right: 16px } .logo svg { height: 20px } }
 html.docked .nav-name { grid-template-columns: 1fr; visibility: visible; margin-right: 16px }
-@media (max-width: 519px) { .nav-name .last { display: none } }
 .nav-name, .theme { flex: none }
 .nav-name a { justify-content: flex-start }
-/* Small phones: tighten the links so the docked first name and the 44px theme toggle both fit; below 360px the name stays out. */
-@media (max-width: 399px) { .nav a { padding-inline: 2px } html.docked .nav-name { margin-right: 8px } }
-@media (max-width: 359px) { .nav-name { display: none } }
+/* Phones: the mark already names the page, so the docked name stays out; below 400px the links tighten to fit beside the toggle. */
+@media (max-width: 519px) { .nav-name { display: none } }
+@media (max-width: 399px) { .nav a { padding-inline: 2px } }
 @media (min-width: 640px) { html.docked .nav-name { margin-right: 24px } }
 @media (min-width: 1024px) { .nav-name a { font-size: calc(20 * var(--k)) } }
 

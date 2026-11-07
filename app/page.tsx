@@ -66,8 +66,18 @@ export default function Home() {
     <>
       <header className="nav">
         <div className="nav-in">
+          {/* The KM mark: ink strokes, burnt-orange counter. The site's one brand mark (favicon, og image, here). */}
+          <a className="logo" href="#" aria-label={`${identity.name}, back to top`}>
+            <svg viewBox="0 0 75.648 64" aria-hidden="true">
+              <polygon points="13.074,32 33.648,2.175 33.648,61.825" fill="var(--orange)" />
+              <g fill="none" stroke="currentColor" strokeWidth="10" strokeMiterlimit="30">
+                {/* Strokes overrun the viewBox on purpose: the svg's overflow clip cuts every end flat at the top and bottom. */}
+                <path d="M5 -10V74M35.696 -9.6L7 32L35.696 73.6M38.648 74V-10M38.648 0L54.648 23.195L70.648 0M70.648 -10V74" />
+              </g>
+            </svg>
+          </a>
           {/* Docks once the hero name has scrolled under the nav (html.docked, set in the boot script). */}
-          <div className="nav-name"><a href="#" aria-label={`${identity.name}, back to top`}>{first}<span className="last">{" "}{rest.join(" ")}</span></a></div>
+          <div className="nav-name"><a href="#" aria-label={`${identity.name}, back to top`}>{first}{" "}{rest.join(" ")}</a></div>
           <nav aria-label="Sections">
             <ul>{nav.map((n) => <li key={n.href}><a href={n.href}>{n.label}</a></li>)}</ul>
           </nav>
