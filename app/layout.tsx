@@ -24,7 +24,7 @@ const commitMono = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://karthikmandli.vercel.app"),
+  metadataBase: new URL("https://karthikmandli.com"),
   title: identity.name,
   description: identity.description,
   openGraph: {
