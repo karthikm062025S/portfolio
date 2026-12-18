@@ -46,6 +46,13 @@ export type ExperienceRow = { date: string; place: string; role: string; plain: 
 
 export const experience: ExperienceRow[] = [
   {
+    date: "2026 – now",
+    place: "Virginia Tech University Libraries",
+    role: "Metadata and AI student assistant",
+    plain: "Test generative AI tools for metadata generation, refining prompts and checking model outputs against established standards.",
+    tag: { label: "LLM evaluation", glyph: "list-checks" },
+  },
+  {
     date: "2026",
     place: "Independent research",
     role: "Multimodal AI researcher",

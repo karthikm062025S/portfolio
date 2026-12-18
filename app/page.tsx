@@ -114,18 +114,27 @@ export default function Home() {
           <ul className="rows">
             {experience.map((r, i) => (
               <li key={r.place} className="reveal" style={stagger(i)}>
-                <details>
-                  <summary>
+                {r.story || r.lines ? (
+                  <details>
+                    <summary>
+                      <span className="r-date label">{r.date}</span>
+                      <span className="r-title"><b>{r.place}</b> <span className="muted">· {r.role}</span></span>
+                      <span className="r-plain">{r.plain}</span>
+                      {r.tag && <Lead tag={r.tag} />}
+                      {toggle}
+                    </summary>
+                    <div className="r-body">
+                      {r.story ? <Story lines={r.story} /> : r.lines?.map((l) => <p key={l}>{l}</p>)}
+                    </div>
+                  </details>
+                ) : (
+                  <div className="r-static">
                     <span className="r-date label">{r.date}</span>
                     <span className="r-title"><b>{r.place}</b> <span className="muted">· {r.role}</span></span>
                     <span className="r-plain">{r.plain}</span>
                     {r.tag && <Lead tag={r.tag} />}
-                    {toggle}
-                  </summary>
-                  <div className="r-body">
-                    {r.story ? <Story lines={r.story} /> : r.lines?.map((l) => <p key={l}>{l}</p>)}
                   </div>
-                </details>
+                )}
               </li>
             ))}
           </ul>

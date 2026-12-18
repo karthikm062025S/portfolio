@@ -158,8 +158,9 @@ html.docked .nav-name { grid-template-columns: 1fr; visibility: visible; margin-
 .r-plain { margin-top: 2px; color: var(--muted); font-size: 15px; line-height: 1.5; text-wrap: pretty }
 .nw { white-space: nowrap }
 summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 6px; align-content: center; padding-block: calc(18 * var(--k)); min-height: 56px }
+.r-static { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 6px; align-content: center; padding-block: calc(18 * var(--k)); min-height: 56px }
 summary::-webkit-details-marker { display: none }
-summary .r-title, summary .r-plain { padding-right: 48px }
+summary .r-title, summary .r-plain, .r-static .r-title, .r-static .r-plain { padding-right: 48px }
 .pm { position: absolute; right: 0; top: 22px; width: 44px; height: 44px; display: grid; place-items: center; color: var(--muted) }
 .proj .pm { top: 10px }
 .r-body { padding: calc(4 * var(--k)) 0 20px; font: 400 15px/1.53 var(--f-sans) }
